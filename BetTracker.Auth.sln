@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BetTracker.Auth", "BetTracker.Auth\BetTracker.Auth.csproj", "{041DC769-774D-4852-9A04-092C3AAD597B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BetTracker.Auth.API", "BetTracker.Auth.API\BetTracker.Auth.API.csproj", "{07379FF7-352E-4D19-BE64-58E9E634552E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{041DC769-774D-4852-9A04-092C3AAD597B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{041DC769-774D-4852-9A04-092C3AAD597B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{041DC769-774D-4852-9A04-092C3AAD597B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{041DC769-774D-4852-9A04-092C3AAD597B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07379FF7-352E-4D19-BE64-58E9E634552E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07379FF7-352E-4D19-BE64-58E9E634552E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07379FF7-352E-4D19-BE64-58E9E634552E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07379FF7-352E-4D19-BE64-58E9E634552E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
